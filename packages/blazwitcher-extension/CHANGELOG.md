@@ -1,5 +1,12 @@
 # blazwitcher
 
+## 1.6.4
+
+### Patch Changes
+
+- fix: upgrade text-search-engine to 1.6.4 for heteronym initials and lower-scored pinyin continuation @cjinhuo · 2026-12-27 · [#c66f8483](https://github.com/cjinhuo/blazwitcher/commit/c66f848334a54d5b270e62f56b8d6410942ac6a8)
+- fix: 升级 text-search-engine 至 1.6.4，修复多音字读音起跳与低分拼音命中后的连续匹配 @cjinhuo · 2026-12-27 · [#c66f8483](https://github.com/cjinhuo/blazwitcher/commit/c66f848334a54d5b270e62f56b8d6410942ac6a8)
+
 ## 1.6.3
 
 ### Patch Changes
